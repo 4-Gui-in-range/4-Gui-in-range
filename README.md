@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-"Hello World!" Me chamo Guilherme, tenho 23 anos, sou recém-formado no Curso Superior em Análise e Desenvolvimento de Sistemas pela UNIFRAN. Sou apaixonado por tecnologia, desenvolvimento e resolução de problemas!
+"Hello World!" Me chamo Guilherme, tenho 25 anos, sou recém-formado no Curso Superior em Análise e Desenvolvimento de Sistemas pela UNIFRAN. Sou apaixonado por tecnologia, desenvolvimento e resolução de problemas!
 
 ---
 
