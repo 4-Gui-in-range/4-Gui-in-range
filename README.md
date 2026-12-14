@@ -2,7 +2,10 @@
 
 **`Desenvolvedor FullStack`**
 
-"Hello World!" Me chamo Guilherme, tenho 25 anos, sou recém-formado no Curso Superior em Análise e Desenvolvimento de Sistemas pela UNIFRAN. Sou apaixonado por tecnologia, desenvolvimento e resolução de problemas!
+Desenvolvedor Full-Stack focado na construção e evolução de plataformas web, sistemas internos e integrações de alta escala nos setores de educação e e-commerce.
+Minha atuação combina visão de produto com engenharia sólida: desde a otimização de performance e SEO técnico (Core Web Vitals, sitemaps multiloja e indexação) até o desenvolvimento de integrações críticas orientadas a eventos (Google Merchant API v1, Algolia e fluxos de checkout).
+Também possuo forte experiência em sistemas corporativos e regras de negócio — incluindo rotinas fiscais (NFS-e e certificados A1), gestão de contratos, fluxos financeiros e recursos voltados à experiência do aluno em plataformas web e mobile.
+Stack principal: PHP, Laravel, JavaScript/TypeScript, React, MySQL, Docker, filas/processamento assíncrono, APIs REST e otimização de Web Vitals.
 
 ---
 
