@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Guilherme Siqueira — Full-Stack Engineer" width="100%" />
+  <img src="banner.svg" alt="Guilherme Dias — Full-Stack Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -11,14 +11,15 @@ Sou engenheiro de software full-stack no **Grupo Eduqi**, construindo e evoluind
 
 > Meu portfólio é jogável: você ganha XP explorando os projetos e sobe pelos cargos da minha trajetória. **[Jogar agora →](https://4-gui-in-range.github.io/)**
 
-## Projetos em destaque
+## Além dos fixados
+
+Os dois projetos principais estão fixados logo abaixo. Estes aqui completam o mapa:
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| [GuardrailHub](https://github.com/4-Gui-in-range/guardrailhub) | Aprovação humana para ações críticas de agentes de IA, com gateway de LLM, controle de custo e sanitização de PII | Laravel · Redis · MySQL · Docker |
-| [CheckoutNova](https://github.com/4-Gui-in-range/CheckoutNova) | Sistema completo de checkout, do front ao banco | React · TypeScript · Node.js · MySQL |
 | [OrbitJump](https://github.com/4-Gui-in-range/OrbitJump) | Jogo mobile de progressão por cliques com física orbital | React Native · Expo · TypeScript |
-| [Portfólio](https://github.com/4-Gui-in-range/4-Gui-in-range.github.io) | Este portfólio gamificado, com SEO técnico e conteúdo indexável sem JavaScript | HTML · CSS · JavaScript |
+| [SynapseStudio](https://github.com/4-Gui-in-range/SynapseStudio) | Aplicativo para criar mapas mentais com ajuda de inteligência artificial | IA · Mapas mentais |
+| [Portfólio gamificado](https://4-gui-in-range.github.io/) | Portfólio jogável com XP, conquistas em carimbo e SEO técnico | HTML · CSS · JavaScript |
 
 ## Stack
 
@@ -50,7 +51,7 @@ Formado em Análise e Desenvolvimento de Sistemas pela Unifran (2023–2025).
 ## Estatísticas
 
 <p align="center">
-  <img alt="Estatísticas do GitHub de Guilherme Siqueira" height="170" src="https://github-readme-stats.vercel.app/api?username=4-Gui-in-range&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=00000000&title_color=2e9e63&icon_color=2e9e63&text_color=8fb8a0" />
+  <img alt="Estatísticas do GitHub de Guilherme Dias" height="170" src="https://github-readme-stats.vercel.app/api?username=4-Gui-in-range&show_icons=true&include_all_commits=true&locale=pt-br&hide_border=true&bg_color=00000000&title_color=2e9e63&icon_color=2e9e63&text_color=8fb8a0" />
 </p>
 
 ---
