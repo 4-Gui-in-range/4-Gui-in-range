@@ -36,6 +36,9 @@ Não comecei programando: passei por trabalho em campo, suporte de TI e implanta
 
 Formado em Análise e Desenvolvimento de Sistemas pela Unifran (2023–2025).
 
+**Certificações** — Claude Code 101 e Claude 101 (Anthropic) · AWS S3 Essentials · Linux Unhatched (Cisco)
+**Idiomas** — Português nativo · Inglês intermediário
+
 ## Atividade recente
 
 <!-- RECENT:START -->
